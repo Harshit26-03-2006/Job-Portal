@@ -1,0 +1,1 @@
+{"name":"job-portal-client","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"bootstrap":"^5.3.9","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@vitejs/plugin-react":"^6.3.1","vite":"^8.4.2"}}
